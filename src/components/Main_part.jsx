@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Customer_Support from "../components/Customer_Support";
+import Customer_Support from "../Customer_Support/Customer_Support";
 import "react-toastify/dist/ReactToastify.css";
 import { ToastContainer, toast } from "react-toastify";
 
